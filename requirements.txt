@@ -1,0 +1,10 @@
+# Core (local run)
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+mlflow>=2.9
+
+# Databricks ingestion path (provided by the Databricks runtime; listed for
+# local/standalone Spark use only)
+# pyspark>=3.4
